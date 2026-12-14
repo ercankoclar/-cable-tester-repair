@@ -1,0 +1,30 @@
+# Video dosyaları
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.AVI
+*.MTS
+
+# Ses dosyaları
+*.wav
+*.WAV
+*.mp3
+*.flac
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Derleme
+build/
+*.o
+*.elf
+
+
+# Kdenlive önbellekleri
+**/audiothumbs/
+**/videothumbs/
+
+# Kdenlive geçici kodlanmış proje kopyaları
+**/.%2Fhome%2F*
